@@ -4,7 +4,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Rishabh Agrawal — Senior Software Engineer</title>
+  <title>Rishabh Agrawal — Software Engineer, Backend &amp; AI Agent Infrastructure</title>
+  <meta name="description"
+    content="Rishabh Agrawal builds backend and AI agent infrastructure at Morphic: the Morphic MCP server, multi-model agent harness, context management, sandboxed code execution and evals.">
+  <meta property="og:title" content="Rishabh Agrawal — Software Engineer, Backend &amp; AI Agent Infrastructure">
+  <meta property="og:description"
+    content="Building the backend that makes AI agents work in production. Previously Avail and Polygon Labs.">
+  <meta property="og:url" content="https://rishabhagrawalzra.github.io/rishabhagrawalzra/">
   <link
     href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=JetBrains+Mono:wght@300;400;500&family=Fraunces:ital,wght@0,300;0,400;1,300&display=swap"
     rel="stylesheet">
@@ -99,8 +105,8 @@
       display: inline-block;
     }
 
-    /* FIX 4: "open to work" badge */
-    .open-badge {
+    /* Current-role badge */
+    .status-badge {
       display: inline-flex;
       align-items: center;
       gap: 6px;
@@ -115,26 +121,13 @@
       letter-spacing: 0.08em;
     }
 
-    .open-badge::before {
+    .status-badge::before {
       content: '';
       width: 6px;
       height: 6px;
       border-radius: 50%;
       background: var(--green);
       display: inline-block;
-      animation: pulse 2s ease-in-out infinite;
-    }
-
-    @keyframes pulse {
-
-      0%,
-      100% {
-        opacity: 1;
-      }
-
-      50% {
-        opacity: 0.3;
-      }
     }
 
     .contact-links {
@@ -165,7 +158,7 @@
       opacity: 0.5;
     }
 
-    /* FIX 5: download CV link — no arrow suffix */
+    /* Download CV link — down arrow instead of the external-link arrow */
     .contact-links a.dl-cv {
       color: var(--accent);
       border: 1px solid var(--accent-dim);
@@ -687,62 +680,106 @@
     <header>
       <div>
         <div class="name">Rishabh <span>Agrawal</span></div>
-        <!-- FIX 1: added one-line hook -->
-        <div class="title-tag">Senior Software Engineer · Backend &amp; Blockchain Infrastructure · DA Layer</div>
-        <!-- FIX 4: open to work badge -->
-        <div class="open-badge">Open to new roles &nbsp;·&nbsp; Remote</div>
+        <div class="title-tag">Software Engineer · Backend &amp; AI Agent Infrastructure</div>
+        <div class="status-badge">Currently at Morphic &nbsp;·&nbsp; Remote</div>
       </div>
       <div class="contact-links">
-        <!-- FIX 5: download CV link -->
-        <a href="/resume.pdf" class="dl-cv">Download CV</a>
+        <!-- Download CV returns once resume.pdf is in this repo: <a href="resume.pdf" class="dl-cv">Download CV</a> -->
         <a href="mailto:rishabhagrawalzra@gmail.com">rishabhagrawalzra@gmail.com</a>
         <a href="https://www.linkedin.com/in/rishabhagrawalzra/">LinkedIn</a>
         <a href="https://github.com/RISHABHAGRAWALZRA">GitHub</a>
         <a href="https://x.com/rsh_agrawal">X / Twitter</a>
-        <a href="tel:+918989436401">+91 89894 36401</a>
       </div>
     </header>
 
     <!-- SUMMARY -->
-    <!-- FIX 2: "2+ years" → "4+ years" -->
     <div class="summary">
-      Senior software engineer with 4+ years building production backend and blockchain infrastructure in Go, Rust, and
-      TypeScript — owning architecture, implementation, and production reliability end-to-end. Designed systems
-      sustaining 11,000 TPS (1B+ transactions/day), shipped protocol-level integrations across OP-Stack, Arbitrum Nitro,
-      Polygon CDK, ZK Sync Era, and Sovereign SDK adopted by 7+ production L2s, and contributed upstream changes merged
-      directly into OffchainLabs/nitro and Sovereign-Labs/sovereign-sdk. Operates comfortably at every layer —
-      distributed Go backends, Rust sequencer internals, ZK proof pipelines, Solidity settlement contracts, and
-      cross-chain cryptographic signing systems.
+      I build the backend that makes AI agents work in production: the agent harness, the tools agents call, and the
+      infrastructure around them — multi-model orchestration, context management, sandboxed code execution, evals and
+      cost. At Morphic, an AI creative studio for video, images and voice, I built and own the Morphic MCP server and work
+      on its AI agent, the Copilot. Before that, 3.5 years of high-throughput backend and blockchain infrastructure in Go,
+      Rust and TypeScript at Avail and Polygon Labs, including data-availability integrations live on 7+ production
+      chains and upstream changes merged into OffchainLabs/nitro and Sovereign-Labs/sovereign-sdk.
     </div>
 
     <!-- EXPERIENCE -->
     <section>
       <div class="section-label">Experience</div>
 
-      <!-- Avail -->
+      <!-- Morphic -->
       <div class="job">
         <div class="job-header">
           <div>
-            <div class="company"><a href="https://www.availproject.org/">Avail Project</a></div>
-            <div class="role">Senior Software Engineer — Backend &amp; Blockchain Infrastructure · Remote, India</div>
+            <div class="company"><a href="https://morphic.com">Morphic</a></div>
+            <div class="role">Software Engineer — Backend &amp; AI Agent Infrastructure · Remote, India</div>
           </div>
-          <!-- FIX 3: "Present" → "Mar 2026" -->
-          <div class="period">Aug 2023 — Mar 2026</div>
+          <div class="period">Aug 2026 — Present</div>
         </div>
         <ul class="bullets">
 
           <li>
-            <strong>High-Throughput EVM Pipeline — 11K TPS / 1B tx/day</strong> — Owned end-to-end design and
-            implementation of a large-scale EVM benchmarking system: architected orchestration to spin up and manage a
-            distributed fleet of EVM chains, built a concurrent transaction generation system sustaining 11,000 TPS in
-            aggregate (1B+ transactions/day), designed a real-time transaction indexer capturing full on-chain state
-            across all chains, and built an efficient query layer over the indexed data for throughput analysis. First
-            system to validate DA performance at this scale for Avail.
+            <strong>Morphic MCP Server — designed, built and owned end to end</strong> — A remote
+            <a href="https://modelcontextprotocol.io">MCP</a> server that lets Claude, ChatGPT and other AI apps drive
+            Morphic, with 80+ tools across image, video, audio, voice, timeline and 3D work. Runs its own OAuth 2.1
+            authorization server (PKCE, rotating refresh tokens with reuse detection, SSRF-guarded client metadata
+            discovery, per-organization access control) and renders interactive MCP App views inside Claude and ChatGPT:
+            generation cards, model and voice pickers, plan approval, and timeline and 3D previews.
           </li>
 
           <li>
-            <strong>Rollup Integrations</strong> — Designed and implemented Avail DA adapters across leading rollup
-            stacks, enabling rollups to replace Ethereum calldata with Avail DA through pluggable interfaces.
+            <strong>Copilot Tasks over MCP</strong> — An outside agent hands a whole multi-step job to Morphic's agent,
+            which keeps running on the server under a hard credit limit after the caller's turn ends. Backed by idempotent
+            paid calls, per-organization credit caps, per-tool and per-client metrics, and end-to-end tests that drive the
+            server with real agents.
+          </li>
+
+          <li>
+            <strong>Multi-Model Agent Harness</strong> — Brought a dozen frontier models from Anthropic, OpenAI, Google,
+            xAI and others into the Copilot's harness as orchestrator and subagent models, each with its own prompts,
+            routing and staged rollout by plan tier.
+          </li>
+
+          <li>
+            <strong>Context Management</strong> — Per-model compaction limits, leaner tool results and prompt-cache
+            tuning. Now moving the compaction trigger from a byte estimate (7% off in testing) to the provider's own token
+            count (under 1% off), behind a shadow meter first.
+          </li>
+
+          <li>
+            <strong>Sandboxed Code Execution</strong> — Cut sandbox API requests per agent command, moved file restores
+            into the sandbox, and fixed request-size and network-reach failures.
+          </li>
+
+          <li>
+            <strong>Workflow &amp; Prompt Redesign</strong> — Moved the deterministic steps of production agent
+            workflows out of the prompt and into a code library: LLM cost per minute of output down 69% on one workflow in
+            production; on another, cost per run down 21% at equal or better quality in staging trials, with half the
+            model steps.
+          </li>
+
+          <li>
+            <strong>Evals &amp; Benchmarks</strong> — A benchmark harness that runs candidate models on real customer
+            workflows with real generations, graded by LLM judges against pinned rubrics, with cost attributed per model
+            and per subagent. Used for model sweeps and A/B tests of workflow and prompt variants before changing defaults.
+          </li>
+
+        </ul>
+      </div>
+
+      <!-- Avail -->
+      <div class="job">
+        <div class="job-header">
+          <div>
+            <div class="company"><a href="https://www.availproject.org/">Avail</a></div>
+            <div class="role">Software Engineer — Backend &amp; Blockchain Infrastructure · Remote, India</div>
+          </div>
+          <div class="period">Jul 2023 — May 2026</div>
+        </div>
+        <ul class="bullets">
+
+          <li>
+            <strong>Rollup Integrations</strong> — Designed and implemented Avail DA adapters across five rollup
+            stacks, letting rollups replace Ethereum calldata with Avail DA through pluggable interfaces.
             <ul class="stack-list" style="margin-top:12px;">
               <li><span class="stack-name">OP-Stack</span>
                 <a
@@ -773,16 +810,12 @@
           </li>
 
           <li>
-            <strong>Upstream Protocol Contributions</strong> — Core DA interface changes merged upstream into canonical
-            repositories:
+            <strong>Production Adoption &amp; Upstream Merges</strong> — DA integrations and Solidity verifier contracts
+            (including ZKsync Era's diamond-proxy contracts) live on 7+ production chains, with core interface changes
+            merged upstream into
             <a href="https://github.com/OffchainLabs/nitro/pull/2666">OffchainLabs/nitro #2666</a> and
-            <a href="https://github.com/Sovereign-Labs/sovereign-sdk/pull/1709">Sovereign-Labs/sovereign-sdk #1709</a> —
-            enabling modular DA support without forking base protocol implementations.
-          </li>
-
-          <li>
-            <strong>Production Rollup Adoption</strong> — Built DA integration and Solidity verifier contracts enabling
-            Avail DA attestations in the proof settlement pipeline. Adopted by:
+            <a href="https://github.com/Sovereign-Labs/sovereign-sdk/pull/1709">Sovereign-Labs/sovereign-sdk #1709</a>.
+            Adopted by:
             <div class="l2-badges" style="margin-top:8px;">
               <a class="l2-badge" href="https://l2beat.com/scaling/projects/sxt#contracts">Space and Time (SxT)</a>
               <a class="l2-badge" href="https://l2beat.com/scaling/projects/sophon">Sophon</a>
@@ -791,25 +824,23 @@
           </li>
 
           <li>
-            <strong>Smart Contract Infrastructure</strong> — Implemented Solidity verifier contracts across Arbitrum
-            Nitro, Polygon CDK, and ZK Sync Era (diamond proxy architecture) to validate Avail DA commitments within
-            rollup settlement pipelines.
+            <strong>EVM Benchmarking System — 11K TPS</strong> — Built a large-scale benchmarking system: orchestration
+            for a distributed fleet of EVM chains, a concurrent transaction generator sustaining 11,000 TPS in aggregate,
+            and a real-time indexer and query layer for throughput analysis. The first system to validate Avail DA
+            performance at this scale.
           </li>
 
           <li>
-            <strong>Distributed Cross-Chain Payment Backend — Avail Nexus</strong> — Extended a Go-based distributed
-            backend in <a href="https://github.com/availproject/ca-node">ca-node</a> for the Nexus chain abstraction
-            protocol — adding fee grant flows, sponsored approvals, RFF publishing, cross-chain balance queries, and
-            threshold signature generation via MPC using secp256k1 and ed25519. Involved distributed state consistency,
-            cryptographic key management, and fault-tolerant multi-step transaction coordination across chains.
+            <strong>Avail Nexus — Cross-Chain Payment Backend (Go)</strong> — Extended the Go backend in
+            <a href="https://github.com/availproject/ca-node">ca-node</a> with fee grants, sponsored approvals,
+            cross-chain balance queries and MPC threshold signatures (secp256k1, ed25519), coordinating multi-step
+            transactions across chains.
           </li>
 
           <li>
-            <strong>Browser-Native Verification Module (Rust → WASM)</strong> — Ported DA sampling and block
-            verification logic from the <a href="https://github.com/availproject/avail-light/tree/main">Avail light
-              client</a> into a WASM module — enabling browser-native chain verification without a native binary.
-            Required WASM-safe Rust, careful memory boundary reasoning, and execution environment constraint analysis.
-            Extended DA verification reach to web clients and dApps without rewriting core logic.
+            <strong>Browser-Native Verification (Rust → WASM)</strong> — Ported DA sampling and block verification from
+            the <a href="https://github.com/availproject/avail-light/tree/main">Avail light client</a> into a WASM module,
+            so web clients and dApps verify the chain without a native binary.
           </li>
 
         </ul>
@@ -822,7 +853,7 @@
             <div class="company">Polygon Labs</div>
             <div class="role">Backend Engineer · Remote, India</div>
           </div>
-          <div class="period">Dec 2022 — Aug 2023</div>
+          <div class="period">Nov 2022 — Jul 2023</div>
         </div>
         <ul class="bullets">
           <li>
@@ -915,14 +946,25 @@
       <div class="section-label">Technical Skills</div>
       <div class="skills-grid">
         <div class="skill-row">
+          <div class="skill-cat">AI Systems</div>
+          <div class="skill-items">
+            <span class="skill-pill highlight">MCP</span>
+            <span class="skill-pill highlight">Agent harnesses</span>
+            <span class="skill-pill highlight">Multi-model LLM orchestration</span>
+            <span class="skill-pill">Context compaction</span>
+            <span class="skill-pill">Prompt caching</span>
+            <span class="skill-pill">Evals &amp; LLM-as-judge</span>
+            <span class="skill-pill">Sandboxed code execution</span>
+          </div>
+        </div>
+        <div class="skill-row">
           <div class="skill-cat">Languages</div>
           <div class="skill-items">
+            <span class="skill-pill highlight">TypeScript</span>
             <span class="skill-pill highlight">Golang</span>
             <span class="skill-pill highlight">Rust</span>
-            <span class="skill-pill highlight">Solidity</span>
-            <span class="skill-pill">TypeScript</span>
-            <span class="skill-pill">JavaScript</span>
             <span class="skill-pill">SQL</span>
+            <span class="skill-pill">Solidity</span>
           </div>
         </div>
         <div class="skill-row">
@@ -930,60 +972,37 @@
           <div class="skill-items">
             <span class="skill-pill">Distributed systems</span>
             <span class="skill-pill">Event-driven architecture</span>
+            <span class="skill-pill">PostgreSQL</span>
+            <span class="skill-pill">Redis</span>
+            <span class="skill-pill">Kafka</span>
+            <span class="skill-pill">Temporal</span>
             <span class="skill-pill">gRPC</span>
-            <span class="skill-pill">REST</span>
+            <span class="skill-pill">OAuth 2.1</span>
             <span class="skill-pill">WebSockets</span>
-            <span class="skill-pill">pub/sub</span>
-            <span class="skill-pill">WASM</span>
-          </div>
-        </div>
-        <div class="skill-row">
-          <div class="skill-cat">Rollup Infrastructure</div>
-          <div class="skill-items">
-            <span class="skill-pill highlight">OP-Stack</span>
-            <span class="skill-pill highlight">Arbitrum Nitro</span>
-            <span class="skill-pill highlight">Polygon CDK</span>
-            <span class="skill-pill highlight">ZK Sync Era</span>
-            <span class="skill-pill">Sovereign SDK</span>
-          </div>
-        </div>
-        <div class="skill-row">
-          <div class="skill-cat">Blockchain Systems</div>
-          <div class="skill-items">
-            <span class="skill-pill">go-ethereum (Geth)</span>
-            <span class="skill-pill">libp2p</span>
-            <span class="skill-pill">gRPC</span>
-            <span class="skill-pill">Substrate</span>
-          </div>
-        </div>
-        <div class="skill-row">
-          <div class="skill-cat">ZK & Cryptography</div>
-          <div class="skill-items">
-            <span class="skill-pill">KZG commitments</span>
-            <span class="skill-pill">Erasure coding</span>
-            <span class="skill-pill">ZK-EVM architecture</span>
-            <span class="skill-pill">TSS / secp256k1 / ed25519</span>
-            <span class="skill-pill">WASM</span>
-          </div>
-        </div>
-        <div class="skill-row">
-          <div class="skill-cat">Smart Contracts</div>
-          <div class="skill-items">
-            <span class="skill-pill highlight">Solidity</span>
-            <span class="skill-pill">Foundry</span>
-            <span class="skill-pill">Hardhat</span>
-            <span class="skill-pill">Diamond Proxy (EIP-2535)</span>
-            <span class="skill-pill">OpenZeppelin</span>
           </div>
         </div>
         <div class="skill-row">
           <div class="skill-cat">Infrastructure</div>
           <div class="skill-items">
             <span class="skill-pill">Docker</span>
+            <span class="skill-pill">Cloud Run</span>
+            <span class="skill-pill">Vercel AI SDK</span>
             <span class="skill-pill">Kurtosis</span>
-            <span class="skill-pill">Redis</span>
             <span class="skill-pill">MongoDB</span>
-            <span class="skill-pill">Kafka</span>
+          </div>
+        </div>
+        <div class="skill-row">
+          <div class="skill-cat">Blockchain Infrastructure</div>
+          <div class="skill-items">
+            <span class="skill-pill">OP Stack</span>
+            <span class="skill-pill">Arbitrum Nitro</span>
+            <span class="skill-pill">Polygon CDK</span>
+            <span class="skill-pill">ZKsync Era</span>
+            <span class="skill-pill">Sovereign SDK</span>
+            <span class="skill-pill">Solidity &amp; Foundry</span>
+            <span class="skill-pill">KZG &amp; erasure coding</span>
+            <span class="skill-pill">TSS (secp256k1 / ed25519)</span>
+            <span class="skill-pill">WASM</span>
           </div>
         </div>
       </div>

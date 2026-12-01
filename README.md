@@ -49,13 +49,10 @@ Morphic is an AI creative studio for video, images and voice. I work on its AI a
 **ABV-IIITM Gwalior** — Integrated B.Tech (IT) + MBA, 2018 – 2023
 
 ## 📫 Connect
-[Portfolio](https://rishabhagrawalzra.github.io/) · [LinkedIn](https://www.linkedin.com/in/rishabhagrawalzra/) · [Email](mailto:rishabhagrawalzra@gmail.com) · [X](https://x.com/rsh_agrawal)
+[Portfolio](https://rishabhagrawalzra.github.io/rishabhagrawalzra/) · [LinkedIn](https://www.linkedin.com/in/rishabhagrawalzra/) · [Email](mailto:rishabhagrawalzra@gmail.com) · [X](https://x.com/rsh_agrawal)
 
 <p align="center">
-  <a href="https://github.com/RISHABHAGRAWALZRA/rishabhagrawalzra.github.io">
+  <a href="https://github.com/RISHABHAGRAWALZRA?tab=followers">
     <img alt="GitHub followers" src="https://img.shields.io/github/followers/RISHABHAGRAWALZRA?style=social">
-  </a>
-  <a href="https://github.com/RISHABHAGRAWALZRA/rishabhagrawalzra.github.io/stargazers">
-    <img alt="GitHub stars" src="https://img.shields.io/github/stars/RISHABHAGRAWALZRA/rishabhagrawalzra.github.io?style=social">
   </a>
 </p>
