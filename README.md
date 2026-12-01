@@ -1,63 +1,55 @@
-# Rishabh Agrawal — Senior Software Engineer
+# Rishabh Agrawal
 
-👋 Hi there! I'm a Senior Software Engineer specializing in **backend systems and blockchain infrastructure** with 4+ years of experience building production-grade distributed systems.
+**Software Engineer — Backend & AI Agent Infrastructure @ [Morphic](https://morphic.com)**
 
-## 🚀 Professional Summary
+I build the backend that makes AI agents work in production: the agent harness, the tools agents call, and the infrastructure around them — multi-model orchestration, context management, sandboxed code execution, evals and cost. Before Morphic I spent 3.5 years on high-throughput backend and blockchain infrastructure in Go, Rust and TypeScript at Avail and Polygon.
 
-Senior software engineer with 4+ years building **production backend and blockchain infrastructure in Go, Rust and TypeScript** — owning architecture, implementation, and production reliability end-to-end. Designed systems sustaining **11,000 TPS (1B+ transactions/day)**, shipped protocol-level integrations across **OP-Stack, Arbitrum Nitro, Polygon CDK, ZK Sync Era, and Sovereign SDK** adopted by **7+ production L2s**, and contributed upstream changes merged directly into **OffchainLabs/nitro** and **Sovereign-Labs/sovereign-sdk**.
+## 🤖 Now — Morphic · Aug 2026 – present
 
-Operates comfortably at every layer — distributed Go backends, Rust sequencer internals, ZK proof pipelines, Solidity settlement contracts, and cross-chain cryptographic signing systems.
+Morphic is an AI creative studio for video, images and voice. I work on its AI agent, the Copilot, and built its MCP server.
 
-## 🧠 Technical Expertise
+**Morphic MCP server — designed, built and owned end to end**
+- A remote [MCP](https://modelcontextprotocol.io) server that lets Claude, ChatGPT and other AI apps drive Morphic, with 80+ tools across image, video, audio, voice, timeline and 3D work.
+- Its own OAuth 2.1 authorization server: PKCE, rotating refresh tokens with reuse detection, SSRF-guarded client metadata discovery and per-organization access control.
+- Interactive MCP App views rendered inside Claude and ChatGPT: generation cards, model and voice pickers, plan approval, and timeline and 3D previews.
+- Copilot tasks: an outside agent hands a whole multi-step job to Morphic's agent, which keeps running on the server under a hard credit limit after the caller's turn ends.
+- Idempotent paid calls, per-organization credit caps, per-tool and per-client metrics, and end-to-end tests that drive the server with real agents.
 
-- **Languages**: Go, Rust, TypeScript, Solidity, JavaScript, SQL
-- **Blockchain Infrastructure**: OP-Stack, Arbitrum Nitro, Polygon CDK, ZK Sync Era, Sovereign SDK
-- **Backend Systems**: Distributed systems, Event-driven architecture, gRPC, REST, WebSockets
-- **Smart Contracts**: Solidity, Foundry, Hardhat, Diamond Proxy (EIP-2535)
-- **ZK & Cryptography**: KZG commitments, Erasure coding, ZK-EVM architecture, TSS/secp256k1/ed25519
-- **Infrastructure**: Docker, Kurtosis, Redis, MongoDB, Kafka
+**Agent harness**
+- **Model integration:** brought a dozen frontier models from Anthropic, OpenAI, Google, xAI and others into the harness as orchestrator and subagent models, each with its own prompts, routing and staged rollout by plan tier.
+- **Context management:** per-model compaction limits, leaner tool results and prompt-cache tuning; now moving the compaction trigger from a byte estimate (7% off in testing) to the provider's own token count (under 1% off), behind a shadow meter first.
+- **Sandboxed code execution:** cut sandbox API requests per agent command, moved file restores into the sandbox, and fixed request-size and network-reach failures.
 
-## 💼 Professional Experience
+**Workflows, prompts and evals**
+- Redesigned production agent workflows by moving deterministic steps out of the prompt and into a code library: LLM cost per minute of output down 69% on one workflow in production; on another, cost per run down 21% at equal or better quality in staging trials, with half the model steps.
+- Built a benchmark harness that runs candidate models on real customer workflows with real generations, graded by LLM judges against pinned rubrics, with cost attributed per model and per subagent. Used for model sweeps and A/B tests of workflow and prompt variants before changing defaults.
 
-### Senior Software Engineer — Backend & Blockchain Infrastructure @ [Avail Project](https://www.availproject.org/)
+## ⛓️ Before
 
-_Aug 2023 — Mar 2026_
+**Avail** — Software Engineer, backend & blockchain infrastructure · Jul 2023 – May 2026
+- Data-availability integrations across five rollup stacks (OP Stack, Arbitrum Nitro, Polygon CDK, ZKsync Era, Sovereign SDK), live on 7+ production chains including Sophon, Lens and Space and Time.
+- An EVM benchmarking system: a distributed fleet of chains driven by a concurrent transaction generator at 11K TPS in aggregate, with a real-time indexer and query layer.
+- Avail Nexus, a cross-chain payment backend in Go: fee grants, sponsored approvals and MPC threshold signatures.
+- Ported light-client verification from Rust to WebAssembly so it runs in the browser.
 
-- **High-Throughput EVM Pipeline**: Built end-to-end system sustaining 11K TPS (1B+ transactions/day) with distributed fleet management, concurrent transaction generation, and real-time transaction indexing
-- **Rollup Integrations**: Designed and implemented DA adapters across leading rollup stacks (OP-Stack, Arbitrum Nitro, Polygon CDK, ZK Sync Era, Sovereign SDK)
-- **Upstream Protocol Contributions**: Core DA interface changes merged upstream into OffchainLabs/nitro and Sovereign-Labs/sovereign-sdk
-- **Production Rollup Adoption**: Built DA integration and Solidity verifier contracts; adopted by Space and Time (SxT), Sophon, and Lens
-- **Browser-Native Verification**: Ported DA verification logic to WASM module for browser-native chain verification
+**Polygon Labs** — Backend Engineer · Nov 2022 – Jul 2023
+- Watchgod: an event-driven transaction status service (Node.js, Redis pub/sub, webhooks) that replaced RPC polling.
+- Hardened public wallet APIs, with full unit tests and K6 load testing.
 
-### Backend Engineer @ Polygon Labs
+## 🌐 Open source
+- [OffchainLabs/nitro #2666](https://github.com/OffchainLabs/nitro/pull/2666) (Go): modular data-availability interface, merged upstream
+- [Sovereign-Labs/sovereign-sdk #1709](https://github.com/Sovereign-Labs/sovereign-sdk/pull/1709) (Rust): data-availability adapter, merged upstream
 
-_Dec 2022 — Aug 2023_
-
-- **Polygon PoS Open APIs**: Implemented validation logic for public-facing APIs with full test coverage and load testing
-- **Watchgod — Real-Time Transaction Pipeline**: Designed event-driven transaction status service reducing confirmation latency
-
-## 🌐 Open Source Contributions
-
-I've made significant contributions to the blockchain ecosystem with integrations adopted by multiple production L2s:
-
-- **Arbitrum Nitro** — Core interface changes merged into OffchainLabs/nitro
-- **Sovereign SDK** — DA adapter merged into Sovereign-Labs/sovereign-sdk
-- **OP-Stack** — DA adapter with full integration documentation
-- **Polygon CDK** — DA module for validium chains
-- **ZK Sync Era** — Sequencer modifications with diamond proxy contracts
+## 🧠 Stack
+- **AI systems:** MCP, agent harnesses, multi-model LLM orchestration, context compaction, prompt caching, evals and LLM-as-judge, sandboxed code execution
+- **Languages:** TypeScript, Go, Rust, SQL, Solidity
+- **Backend:** PostgreSQL, Redis, Kafka, Temporal, gRPC, OAuth 2.1, Docker, Cloud Run, Vercel AI SDK
 
 ## 📚 Education
+**ABV-IIITM Gwalior** — Integrated B.Tech (IT) + MBA, 2018 – 2023
 
-**B.Tech (IT) + MBA Integrated Program** — ABV-IIITM Gwalior (2018 — 2023)
-
-## 📫 Let's Connect
-
-- 🌐 [Portfolio Website](https://rishabhagrawalzra.github.io/)
-- 📧 [Email](mailto:rishabhagrawalzra@gmail.com)
-- 💼 [LinkedIn](https://www.linkedin.com/in/rishabhagrawalzra/)
-- 🐙 [GitHub](https://github.com/RISHABHAGRAWALZRA)
-- 🐦 [Twitter](https://x.com/rsh_agrawal)
-- 📱 [+91 89894 36401](tel:+918989436401)
+## 📫 Connect
+[Portfolio](https://rishabhagrawalzra.github.io/) · [LinkedIn](https://www.linkedin.com/in/rishabhagrawalzra/) · [Email](mailto:rishabhagrawalzra@gmail.com) · [X](https://x.com/rsh_agrawal)
 
 <p align="center">
   <a href="https://github.com/RISHABHAGRAWALZRA/rishabhagrawalzra.github.io">
